@@ -1,4 +1,4 @@
-# MEAN:
+## MEAN:
 
 http://meanjs.org/docs.html#overview
 
