@@ -9,6 +9,8 @@ Note: npm must be run as root (or using sudo); bower may NOT be run as root (or 
 * npm install (to resolve dependencies and fill node_modules)
 * bower install (to resolve dependencies and fill bower_stuff)
 
+* grunt (to perform grunt automation tasks designated in gruntfile.js)
+
 ### LiveReload
 LiveReload must be installed on the server -- see installers here http://livereload.com/ 
 
