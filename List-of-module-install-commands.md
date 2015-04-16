@@ -5,6 +5,7 @@ Note: npm must be run as root (or using sudo); bower may NOT be run as root (or 
 * npm install -g generator-angular-fullstack
 * npm install -g generator-angular
 * npm install -g grunt grunt-cli
+* npm install jquery
 
 * bower install esri-leaflet
 
